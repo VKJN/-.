@@ -11,7 +11,7 @@ int main()
     char *array;    
     int shmid;      
 
-    char pathname[] = "task-1server.c"; 
+    char pathname[] = "task-1client.c"; 
 
     key_t key; 
 
